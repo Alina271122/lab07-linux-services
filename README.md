@@ -1,1 +1,9 @@
-# lab07-linux-services
+# Лабораторна робота №7 — Робота з системними сервісами в Linux
+
+Копачова А. Е., група КІ-23-1/9-79, варіант 8
+
+- `current_time_79_8.c` — утиліта, що записує поточний час у лог-файл (завдання 3)
+- `Makefile` — збірка (`make`) і встановлення як глобальної команди (`make install`)
+- `setup.sh` — підготовка GitHub Codespace: SSH-сервер, cron, rsyslog, користувачі student1 (PC1) і student2 (PC2)
+
+Запуск у Codespace: `bash setup.sh`, далі команди зі звіту.
